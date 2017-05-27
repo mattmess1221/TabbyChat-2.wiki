@@ -1,4 +1,3 @@
-##Filters
 Filters are used to redirect incoming chat into custom channels. This is done through the use of regular expressions (regex). Filters are saved per-server and can be created via the server settings panel.
 
 To create a new filter, right-click on the `*` channel tab to access TabbyChat's settings. Then click on the `Server` tab and click "New" in the Filters section. This will create a new empty filter. Click edit to edit it.
